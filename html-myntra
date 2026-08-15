@@ -1,0 +1,58 @@
+ <!DOCTYPE html>
+ <html>
+    <head>
+        <title>Events</title>
+        <link rel = "icon" href = "img/date.png">
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        
+        <style>
+            body {
+                font-family: 'Montserrat', sans-serif;
+            }
+        </style>
+
+
+    </head>
+
+    <body bgcolor="Black" style = "color:white">
+        <center>
+        <h1>Upcoming events 🗓️</h1>
+        <p>Dont miss any of the events, it is very important</p>
+        </center>
+        <hr>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid nihil ipsum vitae exercitationem, architecto sequi, ea rerum aspernatur fuga molestiae explicabo nulla tenetur perspiciatis repellendus similique tempore officia voluptatum impedit?
+        </p>
+
+        <center>
+        <img src = "img/event1.png">
+        <h1>Photo Gallery event</h1>
+        <h2>Free Entry | Free Food | Pets are not allowed</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate rerum beatae cupiditate impedit autem soluta, totam, hic fugit possimus, veniam culpa? Esse in officia rerum eum beatae. Natus sed, accusantium dolores enim neque similique nostrum placeat exercitationem eum fugit magnam expedita iure vitae numquam quasi praesentium ipsum et quaerat suscipit.</p>
+        </center>
+
+        <center>
+            <img src = "img/event2.png"
+            <h1>
+                <a href = "https://www.myntra.com/">Fashion Stores</a>
+            </h1>
+            <h2>Free Entry | Free Food | Pets are not allowed</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate rerum beatae cupiditate impedit autem soluta, totam, hic fugit possimus, veniam culpa? Esse in officia rerum eum beatae. Natus sed, accusantium dolores enim neque similique nostrum placeat exercitationem eum fugit magnam expedita iure vitae numquam quasi praesentium ipsum et quaerat suscipit.</p>
+        </center>
+        <hr>
+
+        <center>
+            <h1>Contact</h1>
+            <h2>+916379774471 | gouman008@gmail.com</h2>
+            <p>9th Street Avenue Park,Chennai</p>
+        </center>
+        
+
+    </body>
+
+
+  
+ </html>
